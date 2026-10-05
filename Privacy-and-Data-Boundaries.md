@@ -1,5 +1,11 @@
 # Privacy and Data Boundaries
 
+## AI handoff and Privacy Scrubber
+
+Privacy Scrubber is enabled by default and can mask supported sensitive patterns before copy, export, or an optional AI handoff. The original saved transcript remains unchanged. A scrubbed derivative can still contain sensitive context, and pattern matching is not a compliance guarantee or a replacement for organizational review.
+
+AI handoff is review-first. Better CaptionKeep prepares material inside the extension; it does not place transcript text in a provider URL, paste automatically, or submit for the user. Opening an external AI workspace and transferring reviewed material remain explicit user actions subject to the organization's policy.
+
 ## Local caption capture
 
 - Captions visible in the meeting browser are captured locally.
