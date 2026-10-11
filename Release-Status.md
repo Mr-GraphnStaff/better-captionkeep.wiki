@@ -4,9 +4,9 @@ Last verified: **October 10, 2026**.
 
 | Channel | Version | Status |
 | --- | --- | --- |
-| Chrome Web Store | 5.3.3 public; 5.4.0 in review | Azure Store Release run 716 submitted the verified 5.4.0 package. Google accepted it with state `PENDING_REVIEW`; this is not evidence of public availability. |
+| Chrome Web Store | 5.3.3 public; 5.4.0 draft | Azure Store Release run 726 cancelled the pending 5.4.0 review so the stale Store listing could be replaced before resubmission. The immutable package was not replaced. |
 | Microsoft Edge Add-ons | 5.4.0 public; post-upgrade smoke pending | Microsoft's public listing served version 5.4.0 as updated October 10, 2026. A managed Edge installation received 5.4.0, but the vendor `_metadata` warning recurred during the update; functional smoke verification remains open. |
-| Frozen production release | 5.4.0 | GitHub release, hashes, SBOM, provenance, Store packages, Production checks, protected approval, and Store submissions are complete. Edge is public; Chrome approval/publication and both installed-upgrade smoke tests remain open. |
+| Frozen production release | 5.4.0 | GitHub release, hashes, SBOM, provenance, Store packages, Production checks, and protected approvals are complete. Edge is public; Chrome listing correction/resubmission and both installed-upgrade smoke tests remain open. |
 | Active development release | None | Version 5.4.0 is frozen at Production commit `515819599bcd0c9e3d6d97852d36ef3517e68ac8`. New product work must use a later development lane. |
 | GitHub `v5.3.1` | 5.3.1 | Published immutable release; source commit, checksums, provenance, and Store ZIPs verified. |
 | GitHub `v5.3.0` | 5.3.0 | Retained for audit; withdrawn from further promotion |
@@ -51,6 +51,13 @@ protected Production approval, submitted Chrome for immediate publication
 after review, and submitted Edge for Microsoft certification. Chrome returned
 `PENDING_REVIEW`; the Edge certification submission operation returned
 `Succeeded`.
+
+After the public Store pages exposed stale version-5-era marketing, Azure run
+**726** passed the protected approval and used Chrome's official
+`cancelSubmission` operation. Its preflight recorded
+`published=PUBLISHED/5.3.3` and `submitted=PENDING_REVIEW/5.4.0`; Chrome then
+returned 5.4.0 to draft without changing the immutable package. The corrected
+DAF-TECH listing copy and artwork must be applied before resubmission.
 
 Later on October 10, Microsoft's public Edge Add-ons listing independently
 served **Version 5.4.0** with an **Updated October 10, 2026** date. A managed

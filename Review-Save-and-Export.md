@@ -2,7 +2,7 @@
 
 ## Appearance and language
 
-Open **All Settings → Appearance** to choose a theme and interface language. **Follow browser language** uses the browser preference. In the 5.4 development line, non-English interface catalogs are explicitly labeled as uncertified AI-assisted previews until qualified review is recorded; English remains the authoritative privacy, security, and administration reference.
+Open **All Settings → Appearance** to choose a theme and interface language. **Follow browser language** uses the browser preference. In 5.4, non-English interface catalogs are explicitly labeled as uncertified AI-assisted previews until qualified review is recorded; English remains the authoritative privacy, security, and administration reference.
 
 ## Speaker aliases
 
@@ -25,7 +25,7 @@ Advanced download settings can use a Downloads subfolder and, where the browser 
 
 ## Export formats
 
-All public Store versions support TXT and Markdown. Microsoft Edge Add-ons now serves 5.3.2, which also provides Word export and browser Print / PDF. Chrome continues to serve 5.1.0 and receives those additional formats only after its 5.3.2 review and publication complete.
+Current public Chrome 5.3.3 and Edge 5.4.0 releases support TXT, Markdown, Word export, and browser Print / PDF. Chrome 5.4.0 remains a draft until the corrected listing is submitted, reviewed, and published.
 
 Subtitle export is offered only when an imported official transcript contains real media cue boundaries. Better CaptionKeep does not invent SRT or WebVTT timing from browser observation times.
 
