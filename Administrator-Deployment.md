@@ -23,7 +23,7 @@ English is the current product interface. Canadian French, Spanish, and Intune-e
 
 ## Microsoft 365 import
 
-Verified Teams Transcript requires an organization-owned single-tenant Entra app registration, the documented delegated Microsoft Graph permissions, tenant consent, exact browser redirect URIs, and Teams transcript API access. Enter the tenant/client IDs locally or deploy all three managed Graph policies; managed values take precedence. It is not enabled by a calendar invitation alone. Edge publicly serves 5.4.0. Chrome publicly serves 5.3.3 while the corrected 5.4.0 Store listing is prepared as a draft.
+Verified Teams Transcript requires an organization-owned single-tenant Entra app registration, the documented delegated Microsoft Graph permissions, tenant consent, exact browser redirect URIs, and Teams transcript API access. Enter the tenant/client IDs locally or deploy all three managed Graph policies; managed values take precedence. It is not enabled by a calendar invitation alone. Edge publicly serves 5.4.0. Chrome publicly serves 5.3.3 while the corrected 5.4.0 Store listing is in review.
 
 Use [Microsoft 365 connection](Microsoft-365-Connection) for the user workflow and the repository's [Entra registration runbook](https://github.com/Mr-GraphnStaff/better-captionkeep/blob/master/docs/ENTRA-GRAPH-APP-REGISTRATION.md) for controlled pilot setup.
 

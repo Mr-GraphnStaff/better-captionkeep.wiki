@@ -7,7 +7,7 @@ Better CaptionKeep turns captions already displayed in Microsoft Teams, Google M
 - [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/better-captionkeep/nabjdlnkkaonnbnimnmnhjcbigceebml)
 - [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/better-captionkeep/edefcbdhahfolgkoamkbknjppojpaffk)
 
-Current status on October 10, 2026: Chrome publicly serves **5.3.3** while the corrected 5.4.0 Store listing is prepared as a draft. Edge publicly serves **5.4.0**; its installed-update smoke test remains open because Edge reproduced the vendor `_metadata` warning tracked in Microsoft issue #820.
+Current status on October 10, 2026: Chrome publicly serves **5.3.3** while the corrected 5.4.0 DAF-TECH Store listing is in review. Edge publicly serves **5.4.0**; its installed-update smoke test remains open because Edge reproduced the vendor `_metadata` warning tracked in Microsoft issue #820.
 
 ## Start here
 
@@ -20,7 +20,7 @@ Current status on October 10, 2026: Chrome publicly serves **5.3.3** while the c
 
 The supported public baseline provides live-caption capture in Teams, Google Meet, and Zoom Web, local transcript history and search, TXT, Markdown, Word, and Print/PDF workflows, Privacy Scrubber, recovery, the Evidence Board, and customer-owned Microsoft 365 import.
 
-Edge 5.4.0 adds the On the Fly BYOAI workflow, explicit meeting-source controls, DAF-TECH parent branding, and the new Store campaign. Chrome receives the same package after the corrected draft is reviewed and published.
+Edge 5.4.0 adds the On the Fly BYOAI workflow, explicit meeting-source controls, DAF-TECH parent branding, and the new Store campaign. Chrome receives the same package after the corrected submission is reviewed and published.
 
 ![Better CaptionKeep supports Microsoft Teams, Google Meet, and Zoom Web](https://raw.githubusercontent.com/Mr-GraphnStaff/better-captionkeep/master/store-assets/5.4/01-three-meeting-platforms.png)
 

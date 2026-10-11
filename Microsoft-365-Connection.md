@@ -1,6 +1,6 @@
 # Connect Microsoft 365
 
-> **Availability — October 10, 2026:** Edge publicly serves 5.4.0 and Chrome publicly serves 5.3.3 with the customer-owned Microsoft 365 setup. Chrome 5.4.0 is a draft while its corrected Store listing is prepared. Existing Edge 5.4.0 upgrade verification is still open because of the vendor `_metadata` warning.
+> **Availability — October 10, 2026:** Edge publicly serves 5.4.0 and Chrome publicly serves 5.3.3 with the customer-owned Microsoft 365 setup. The corrected Chrome 5.4.0 Store listing is in review. Existing Edge 5.4.0 upgrade verification is still open because of the vendor `_metadata` warning.
 
 The connector retrieves an official Teams transcript directly from Microsoft Graph into the browser's private local history. Better CaptionKeep's developer does not receive the transcript.
 

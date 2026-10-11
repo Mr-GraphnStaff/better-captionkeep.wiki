@@ -25,7 +25,7 @@ Advanced download settings can use a Downloads subfolder and, where the browser 
 
 ## Export formats
 
-Current public Chrome 5.3.3 and Edge 5.4.0 releases support TXT, Markdown, Word export, and browser Print / PDF. Chrome 5.4.0 remains a draft until the corrected listing is submitted, reviewed, and published.
+Current public Chrome 5.3.3 and Edge 5.4.0 releases support TXT, Markdown, Word export, and browser Print / PDF. The corrected Chrome 5.4.0 listing is in review and will publish after approval.
 
 Subtitle export is offered only when an imported official transcript contains real media cue boundaries. Better CaptionKeep does not invent SRT or WebVTT timing from browser observation times.
 
