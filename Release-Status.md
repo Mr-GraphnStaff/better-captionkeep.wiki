@@ -1,13 +1,29 @@
 # Release Status
 
-Last verified: **October 14, 2026**.
+<!-- captionkeep-6.0-status:start -->
+> **6.0 delivery status:** 6.0.0 is development on `codex/6.0`. Candidate frozen: no.
+> Live provider certification outstanding: chrome, edge, brave, firefox, opera.
+> Open release gates: fullScopeAcceptance, accessibilityAndFailureUat, unchangedWindow, storeApproval, publicParity, installedUpgrade. Azure Boards epic: **#335**.
+> This status does not change historical 5.4 publication records.
+<!-- captionkeep-6.0-status:end -->
+
+6.0 preparation updated: **October 24, 2026**. Historical Store observations below
+were last verified **October 14, 2026**; they are not a fresh Store inspection.
+
+The owner has given GO for release preparation, reported positive UAT, and
+approved the bold DAF-TECH artwork. The artwork gate is complete. Exact-candidate
+freeze, remaining certification and rollout evidence are tracked above.
+6.0 is already in the existing repository on `codex/6.0`; local 5.4 archival
+did not delete GitHub history or promote `master`. Only production distribution
+artifacts under `dist/prod` are published; Development and UAT builds stay local.
+
 
 | Channel | Version | Status |
 | --- | --- | --- |
 | Chrome Web Store | 5.4.0 public; installed-upgrade smoke pending | Google's official listing serves version 5.4.0, updated October 11, 2026, with the corrected title and BYOAI summary. Existing-install upgrade and post-upgrade functional smoke verification remain open. |
 | Microsoft Edge Add-ons | 5.4.0 and DAF-TECH listing refresh public; post-upgrade smoke pending | Microsoft's official listing serves version 5.4.0 and, as verified October 14, the refreshed description plus all five 5.4 screenshots. A managed Edge installation received 5.4.0, but the vendor `_metadata` warning recurred during the update; functional smoke verification remains open. |
-| Frozen production release | 5.4.0 | GitHub release, hashes, SBOM, provenance, Store packages, Production checks, and protected approvals are complete. Chrome and Edge are public; both installed-upgrade smoke tests remain open. |
-| Active development release | None | Version 5.4.0 is frozen at Production commit `515819599bcd0c9e3d6d97852d36ef3517e68ac8`. New product work must use a later development lane. |
+| Frozen production release | 5.4.0 | GitHub release, hashes, SBOM, provenance, Store packages, Production checks, protected approval, and Store submissions are complete. Chrome and Edge are public; both installed-upgrade smoke tests remain open. |
+| Active development release | 6.0.0 | Full-scope development on `codex/6.0`, tracked in Azure Boards Epic #335. Not frozen, certified, submitted, or public. Public 5.4.0 stays unchanged. |
 | GitHub `v5.3.1` | 5.3.1 | Published immutable release; source commit, checksums, provenance, and Store ZIPs verified. |
 | GitHub `v5.3.0` | 5.3.0 | Retained for audit; withdrawn from further promotion |
 
@@ -52,21 +68,12 @@ after review, and submitted Edge for Microsoft certification. Chrome returned
 `PENDING_REVIEW`; the Edge certification submission operation returned
 `Succeeded`.
 
-After the public Store pages exposed stale version-5-era marketing, Azure run
-**726** passed the protected approval and used Chrome's official
-`cancelSubmission` operation. Its preflight recorded
-`published=PUBLISHED/5.3.3` and `submitted=PENDING_REVIEW/5.4.0`; Chrome then
-returned 5.4.0 to draft without changing the immutable package. The corrected
-DAF-TECH listing copy and artwork must be applied before resubmission.
-
-After the product owner saved the corrected description and artwork, Azure run
-**731** reverified and re-uploaded the same immutable 5.4.0 Chrome ZIP, passed
-the protected Production approval, and submitted the corrected draft for
-automatic publication after review. On October 12, Google's official Chrome
-Web Store listing was verified serving **Version 5.4.0** with an **Updated
-October 11, 2026** date, the corrected product title, and the BYOAI summary.
-Chrome public availability is verified; successful existing-install upgrade
-and post-upgrade functional smoke testing remain open.
+After the product owner corrected the Chrome listing, Azure run **731**
+reverified and resubmitted the unchanged package for automatic publication.
+On October 12, Google's official listing was verified serving **Version 5.4.0**
+with an **Updated October 11, 2026** date, the corrected product title, and the
+BYOAI summary. Chrome public availability is verified; successful
+existing-install upgrade and post-upgrade functional smoke testing remain open.
 
 Later on October 10, Microsoft's public Edge Add-ons listing independently
 served **Version 5.4.0** with an **Updated October 10, 2026** date. A managed
