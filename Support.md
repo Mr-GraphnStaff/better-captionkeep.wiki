@@ -1,6 +1,6 @@
 # Support and Bug Reports
 
-Plain language and invented examples are enough; you do not need to diagnose the cause. For usage or deployment help, or to tell us what worked and what was confusing, [ask a question or share feedback](https://github.com/Mr-GraphnStaff/better-captionkeep/issues/new?template=feedback.yml). GitHub requires an account to submit a report.
+Plain language and invented examples are enough; you do not need to diagnose the cause. For usage or deployment help, or to tell us what worked and what was confusing, [ask a question or share feedback](https://github.com/Mr-GraphnStaff/better-captionkeep/issues). GitHub requires an account to submit a report.
 
 Open **All Settings → Feedback and support** for a focused [bug report](https://github.com/Mr-GraphnStaff/better-captionkeep/issues/new?template=bug_report.yml), [feature request](https://github.com/Mr-GraphnStaff/better-captionkeep/issues/new?template=feature_request.yml), or [translation report](https://github.com/Mr-GraphnStaff/better-captionkeep/issues/new?template=localization_report.yml). Search existing issues first and add sanitized evidence to a matching record.
 
