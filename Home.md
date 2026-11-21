@@ -32,7 +32,7 @@ The dark teal DAF-TECH interface is the default. The Theme selector calls that d
 - [Chrome Web Store](https://chromewebstore.google.com/detail/better-captionkeep/nabjdlnkkaonnbnimnmnhjcbigceebml)
 - [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/better-captionkeep/edefcbdhahfolgkoamkbknjppojpaffk)
 
-The Chrome listing checked November 16 shows 6.0.0. The owner confirmed 6.0 in both Stores on October 25. The Windows Administrator Setup application has its own version, currently 6.0.3. [Release status](Release-Status) records those observations separately from future updates and historical incidents.
+The Chrome listing checked November 16 shows 6.0.0. The owner confirmed 6.0 in both Stores on October 25. The Windows Administrator Setup application has its own version, currently 6.0.3-r2 (application version 6.0.3). [Release status](Release-Status) records those observations separately from future updates and historical incidents.
 
 For local builds and controlled testing, use [Development and UAT](Development-and-UAT).
 
