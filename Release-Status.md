@@ -1,14 +1,14 @@
 # Better CaptionKeep 6.0.3 release status
 
-Updated November 20, 2026. **6.0.3 is the current repaired release being prepared for Chrome Web Store and Microsoft Edge Add-ons.** Store review and public availability must be confirmed separately; this page does not claim either is complete.
+Updated November 20, 2026. **6.0.3 is published on GitHub. Microsoft accepted the Edge update for certification; the Chrome draft is uploaded but its review submission requires a dashboard metadata correction.** Store review and public availability must be confirmed separately; this page does not claim either is complete.
 
 ## Current versions
 
 | Component | Current version and status |
 | --- | --- |
-| Extension release | 6.0.3 — setup/capture repairs verified as recorded below; Store submission pending |
+| Extension release | 6.0.3 — GitHub published; Edge certification accepted; Chrome uploaded, submission blocked by metadata |
 | Signed Windows Administrator Setup | 6.0.3 — downloadable signed installer |
-| Public Store baseline | Last recorded observation: 6.0.0; refresh after 6.0.3 approval |
+| Public Store baseline | Chrome API confirmed published 6.0.0 on November 20; 6.0.3 Store availability is not confirmed |
 
 <!-- captionkeep-6.0.3-status:start -->
 > **6.0.3 delivery status:** 6.0.3 is candidate on `master`. Candidate frozen: yes.
@@ -44,3 +44,7 @@ This retained October 24 record is historical; its pending states are not the cu
 <!-- captionkeep-6.0-status:end -->
 
 </details>
+
+## November 20 distribution receipts
+
+[GitHub 6.0.3](https://github.com/Mr-GraphnStaff/better-captionkeep/releases/tag/v6.0.3) contains the verified release files. Microsoft accepted the exact Edge package for certification. Google accepted the Chrome draft upload but rejected review submission with INVALID_ITEM_METADATA and directed correction in its Developer Dashboard; the missing field is not yet identified. No public 6.0.3 Store availability or installed upgrade is claimed. Revised storefront descriptions have not yet been saved in the publisher dashboards. The reviewed setup guide and release copy are published here and in the repository.
