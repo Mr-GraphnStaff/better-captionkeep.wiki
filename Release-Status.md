@@ -1,14 +1,14 @@
 # Better CaptionKeep 6.0.3 release status
 
-Updated November 20, 2026. **6.0.3 is published on GitHub. Microsoft accepted the Edge update for certification; the Chrome draft is uploaded but its review submission requires a dashboard metadata correction.** Store review and public availability must be confirmed separately; this page does not claim either is complete.
+Updated November 20, 2026. GitHub 6.0.3 is public. Direct publisher-dashboard inspection on November 20 verified Chrome 6.0.3 Pending review and Edge 6.0.3 In review, with 6.0.0 still live in both Stores. The owner corrected the missing nativeMessaging justification and manually submitted Chrome; sign-in was not the rejection cause. A subsequent audit found that the approved launch descriptions had not been saved in either Store, and Edge retained its older logo. The approved Edge description is now saved as a draft; correction of both Store listings and artwork is in progress at the explicit direction of the owner. This does not establish publication of corrected metadata, Store approval or installed upgrade.
 
 ## Current versions
 
 | Component | Current version and status |
 | --- | --- |
-| Extension release | 6.0.3 — GitHub published; Edge certification accepted; Chrome uploaded, submission blocked by metadata |
+| Extension release | 6.0.3 — GitHub published; Chrome and Edge review state recorded above; Store approval and installed upgrade unverified |
 | Signed Windows Administrator Setup | 6.0.3 — downloadable signed installer |
-| Public Store baseline | Chrome API confirmed published 6.0.0 on November 20; 6.0.3 Store availability is not confirmed |
+| Public Store baseline | Chrome and Edge publisher dashboards showed 6.0.0 live on November 20; no public 6.0.3 or installed upgrade is claimed |
 
 <!-- captionkeep-6.0.3-status:start -->
 > **6.0.3 delivery status:** 6.0.3 is candidate on `master`. Candidate frozen: yes.
@@ -47,4 +47,6 @@ This retained October 24 record is historical; its pending states are not the cu
 
 ## November 20 distribution receipts
 
-[GitHub 6.0.3](https://github.com/Mr-GraphnStaff/better-captionkeep/releases/tag/v6.0.3) contains the verified release files. Microsoft accepted the exact Edge package for certification. Google accepted the Chrome draft upload but rejected review submission with INVALID_ITEM_METADATA and directed correction in its Developer Dashboard; the missing field is not yet identified. No public 6.0.3 Store availability or installed upgrade is claimed. Revised storefront descriptions have not yet been saved in the publisher dashboards. The reviewed setup guide and release copy are published here and in the repository.
+GitHub 6.0.3 is public. Direct publisher-dashboard inspection on November 20 verified Chrome 6.0.3 Pending review and Edge 6.0.3 In review, with 6.0.0 still live in both Stores. The owner corrected the missing nativeMessaging justification and manually submitted Chrome; sign-in was not the rejection cause. A subsequent audit found that the approved launch descriptions had not been saved in either Store, and Edge retained its older logo. The approved Edge description is now saved as a draft; correction of both Store listings and artwork is in progress at the explicit direction of the owner. This does not establish publication of corrected metadata, Store approval or installed upgrade.
+
+[GitHub 6.0.3](https://github.com/Mr-GraphnStaff/better-captionkeep/releases/tag/v6.0.3) contains the verified release files. Listing corrections do not change the frozen extension packages. Store approval, final public listing parity and installed upgrade remain separate acceptance outcomes. Tracking: [GitHub #240](https://github.com/Mr-GraphnStaff/better-captionkeep/issues/240), linked to Azure Bug 409.
